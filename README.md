@@ -106,7 +106,7 @@ Interactive dashboard
 
 Drill-down analysis
 
-screenshots/ – Screenshots showing key stages of the project:
+– Screenshots showing key stages of the project:
 
 Raw dataset
 
